@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en-us">
+
+<head><meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+  <meta name="x-apple-disable-message-reformatting">
+  <!-- START OF UNICODE-RANGER -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap">
+  <!-- END OF UNICODE-RANGER -->
+  
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+  
+  <title>Genesys</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  
+
+    <!--dark mode styles-->
+    <style type="text/css">
+      :root {
+        color-scheme: light dark;
+        supported-color-schemes: light dark;
+      }
+    </style>
+
+    <style>
+
+      @media (prefers-color-scheme: dark) {
+
+        /* Hides Light Mode-Only Content, Like Images */
+        .light-img {
+          display: none;
+          display: none !important;
+        }
+
+        /* Shows Dark Mode-Only Content, Like Images */
+        .dark-img {
+          display: block !important;
+          overflow: visible !important;
+          float: none !important;
+          max-height: inherit !important;
+          max-width: inherit !important;
+          line-height: auto !important;
+          margin-top: 0px !important;
+          visibility: inherit !important;
+        }
+
+        /* Custom Dark Mode Background Color */
+        .darkmode {
+          background-color: #2C2C2EFF !important;
+        }
+
+        .darkmode2 {
+          background-color: #ebebf5 !important;
+        }
+
+        /* Custom Dark Mode Font Colors */
+        span,
+        li,
+        .light-Bul,
+        .light_Num,
+        .footer,
+        .darkContent,
+        .darkDivider,
+        .keep-white {
+        color: #ffffff !important;
+        }
+      }
+      /* Copy dark mode styles for android support */
+      /* Shows Dark Mode-Only Content, Like Images */
+      [data-ogsc] .dark-img {
+        display: block !important;
+        overflow: visible !important;
+        float: none !important;
+        max-height: inherit !important;
+        max-width: inherit !important;
+        line-height: auto !important;
+        margin-top: 0px !important;
+        visibility: inherit !important;
+      }
+
+      /* Hides Light Mode-Only Content, Like Images */
+      [data-ogsc] .light-img {
+        display: none !important;
+      }
+
+      /* Custom Dark Mode Background Color */
+      [data-ogsc] .darkmode {
+        background-color: #2c2c2e !important;
+      }
+
+      .darkmode2 {
+        background-color: #ebebf5 !important;
+      }
+
+      /* Custom Dark Mode Font Colors */
+      [data-ogsc] span,
+      [data-ogsc] li,
+      [data-ogsc] .light-Bul,
+      [data-ogsc] .light_Num,
+      [data-ogsc] .footer,
+      [data-ogsc] .darkContent,
+      [data-ogsc] .darkDivider,
+      [data-ogsc] .keep-white {
+        color: #ffffff !important;
+      }
+}
+      /* Header padding */
+      .header_padding-left {
+        padding-left: 1.3rem !important;
+      }
+    </style>
+  
+  <style type="text/css">
+    /* For Samsung */
+    #MessageViewBody a  { 
+      color: inherit !important;
+      text-decoration: none !important;
+      font-size: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+     } 
+   } 
+
+    @media only screen and (max-width: 639px)  { 
+
+      /* For smaller screens */
+      #switcher  { 
+        /* Code to show mobile image as a background image */
+        display: block;
+        background-image: url(https://images.mktg.genesys.com/EloquaImages/clients/GenesysTelecommunicationsLaboratoriesInc/%7B8fcfd21a-1a8a-4f86-81c5-f090ecfccf43%7D_GMQ_Tagline_Mobile.gif) !Important;
+        background-repeat: no-repeat !Important;
+        background-position: center !Important;
+        background-size: 100% !important;
+        background-size: cover !important;
+        width: 320px !Important;
+        height: 126px !Important;
+       } 
+
+      /* Code to hide the desktop image on smaller screens devices */
+      #houdini  { 
+        display: none !important;
+       } 
+
+      #switcher2  { 
+        /* Code to show mobile image as a background image */
+        display: block;
+        background-image: url(https://images.mktg.genesys.com/EloquaImages/clients/GenesysTelecommunicationsLaboratoriesInc/%7B682a294f-b678-48cb-93d6-705db962fc3d%7D_gen-alliances-mobile3.png) !Important;
+        background-repeat: no-repeat !Important;
+        background-position: center !Important;
+        background-size: 100% !important;
+        background-size: cover !important;
+        width: 320px !Important;
+        height: 126px !Important;
+       } 
+
+      /* Code to hide the desktop image on smaller screens devices */
+      #houdini2  { 
+        display: none !important;
+       } 
+     } 
+
+    /* Fallback code for unsupported platforms - just resize the hero image*/
+    .image320  { 
+      width: 320px !important;
+      height: auto !important;
+     } 
+  </style>
+  <style type="text/css">
+    /* For 300px wide screens*/
+    @media only screen and (max-width: 328px)
+    /* ===== Client-Specific Styles ===== */
+    body,
+    table,
+    td,
+    a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table,
+    td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      -ms-interpolation-mode: bicubic;
+    }
+
+    /* ===== Reset styles ===== */
+    img {
+      border: 0;
+      height: auto;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+    }
+
+    table {
+      border-collapse: collapse !important;
+    }
+
+    body {
+      height: 100% !important;
+      Margin: 0 !important;
+      padding: 0 !important;
+      width: 100% !important;
+    }
+
+    /* ===== iOS Blue Links ===== */
+    a[x-apple-data-detectors] {
+      color: inherit !important;
+      text-decoration: none !important;
+      font-size: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+    }
+
+    .appleFooter a {
+      color: #0B1228 !important;
+      text-decoration: none !important;
+    }
+  </style>
+
+
+
+
+
+
+
+  <style type="text/css">
+    /* ===== Interactive Styles ===== */
+    /* start html icon effect */
+    .icon>a:hover,
+    .icon>a:hover~a {
+      color: #FFFFFF !important;
+    }
+
+    /* end html icon effect */
+    .column.top1:hover {
+      transition: 0.5s !important;
+      background-color: #e3e3e3 !important;
+      transform: scale(1.05);
+      color: #23395D !important;
+    }
+
+    .column.top2:hover {
+      transition: 0.5s !important;
+      background-color: #F3F3F3 !important;
+      transform: scale(1.05);
+      color: #23395D !important;
+    }
+
+    .reverse .column.first:hover {
+      transition: 0.5s !important;
+      background-color: #F3F3F3 !important;
+      transform: scale(1.05);
+      color: #23395D !important;
+    }
+
+    .reverse .column.last:hover {
+      transition: 0.5s !important;
+      background-color: #e3e3e3 !important;
+      transform: scale(1.05);
+      color: #23395D !important;
+    }
+
+    .row-content {
+      width: 100% !important;
+    }
+
+    .reverse {
+      display: table !important;
+      width: 100% !important;
+    }
+
+    .sup {
+      line-height: 0px;
+      font-size: 60%;
+    }
+
+    .link:hover {
+      text-decoration: none !important;
+      color: #ffffff !important;
+    }
+
+    .hlcta_link:hover {
+      text-decoration: none !important;
+      color: #23395D !important;
+    }
+
+    .fade-slow {
+      transition: 0.3s !important;
+    }
+
+    .fade-slow:hover {
+      transition: 0.3s !important;
+      opacity: 0.5 !important;
+    }
+
+    .bg-rollover:hover {
+      background-color: #585f6a !important;
+    }
+
+    .fadeimg {
+      transition: 0.3s !important;
+      opacity: 1 !important;
+    }
+
+    .fadeimg:hover {
+      transition: 0.3s !important;
+      opacity: 0.5 !important;
+    }
+
+    /* start ORANGE CTA HOVER EFFECTS */
+    .cta_orange {
+      transition: 0.3s !important;
+    }
+
+    .cta_orange span {
+      transition: 0.3s !important;
+    }
+
+    .cta_orange:hover {
+      transition: 0.5s !important;
+      background-color: #CC3715 !important;
+      border: solid 2px #CC3715 !important;
+      color: #ffffff !important;
+    }
+
+    .cta_orange:hover span {
+      transition: 0.3s !important;
+    }
+
+    .cta-border_orange:hover {
+      border-bottom: 3px solid transparent !important;
+    }
+
+    /* end ORANGE CTA HOVER EFFECTS */
+    /* start WHITE CTA HOVER EFFECTS */
+    .cta_white {
+      transition: 0.3s !important;
+    }
+
+    .cta_white span {
+      transition: 0.3s !important;
+    }
+
+    .cta_white:hover {
+      transition: 0.5s !important;
+      border: solid 2px #0B1228 !important;
+      color: #0B1228 !important;
+    }
+
+    .cta_white:hover span {
+      transition: 0.3s !important;
+    }
+
+    .cta-border_white:hover {
+      border-bottom: 3px solid transparent !important;
+    }
+
+    /* end WHITE CTA HOVER EFFECTS */
+/* start NIMBUS CTA HOVER EFFECTS */
+    .cta_nimbus {
+      transition: 0.3s !important;
+    }
+    .cta_nimbus span {
+      transition: 0.3s !important;
+    }
+    .cta_nimbus:hover {
+      transition: 0.5s !important;
+      border: solid 2px #0B1228 !important;
+      color: #0B1228 !important;
+    }
+    .cta_nimbus:hover span {
+      transition: 0.3s !important;
+    }
+   .cta-border_nimbus:hover {
+      border-bottom: 1px solid transparent !important;
+    }
+    /* end NIMBUS CTA HOVER EFFECTS */
+    
+   /* start NIMBUS SHADE CTA HOVER EFFECTS */
+    .cta_nimbus_shade {
+      transition: 0.3s !important;
+    }
+    .cta_nimbus_shade span {
+      transition: 0.3s !important;
+    }
+    .cta_nimbus_shade:hover {
+      transition: 0.5s !important;
+      border: solid 2px #0B1228 !important; 
+      color: #0B1228 !important;
+    }
+    .cta_nimbus_shade:hover span {
+      transition: 0.3s !important;
+    }
+   .cta-border_nimbus_shade:hover {
+      border-bottom: 1px solid transparent !important;
+    }
+    /* end NIMBUS SHADE CTA HOVER EFFECTS */  
+
+    .sup {
+      line-height: 0px;
+      font-size: 60%;
+    }
+
+    .hlcta_link:hover {
+      text-decoration: none !important;
+      color: #23395D !important;
+    }
+
+    .link:hover {
+      text-decoration: none !important;
+      color: #ffffff !important;
+    }
+
+    @media screen and (max-width: 600px) {
+      
+      .mobile-padding {
+      padding-left: 0px !important;
+      padding-right: 0px !important;
+      }
+      
+      .mc10 {
+        padding: 15px 10px 15px 10px !important;
+      }
+
+     .mc13 {
+      width: 50% !important;
+      padding: 15px 10px 15px 10px !important;
+      }
+      
+      #mc10 {
+      width: 100% !important;
+      height: auto !important;
+      max-width: 600px !important;
+      }
+
+      .mpad {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+      }
+
+      .mpadv {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+      }
+
+      .mhide {
+        display: none !important;
+        visibility: hidden !important;
+        width: 0px !important;
+        height: 0px !important;
+        line-height: 0px !important;
+      }
+
+      .mimg {
+        width: 100% !important;
+        height: auto !important;
+        max-width: 600px !important;
+      }
+
+      .height-auto {
+        width: 100% !important;
+        height: auto !important;
+      }
+
+      .hlcta_link:hover {
+        text-decoration: none !important;
+        color: #23395D !important;
+      }
+
+      .row-content {
+        width: 100% !important;
+      }
+
+      .stack .column {
+        width: 100% !important;
+        display: block !important;
+        text-align: left !important;
+        color: #23395D !important;
+      }
+
+      .reverse {
+        display: table !important;
+        width: 100% !important;
+      }
+
+      .reverse .column.first {
+        display: table-footer-group !important;
+        width: 100% !important;
+      }
+
+      .reverse .column.last {
+        display: table-header-group !important;
+        width: 100% !important;
+      }
+
+      .reverse .column.first:hover {
+        display: table-footer-group !important;
+        transition: 0.5s !important;
+        background-color: #F3F3F3 !important;
+        transform: scale(1.05);
+        color: #23395D !important;
+        width: 100% !important;
+      }
+
+      .reverse .column.last:hover {
+        display: table-header-group !important;
+        transition: 0.5s !important;
+        background-color: #e3e3e3 !important;
+        transform: scale(1.05);
+        color: #23395D !important;
+        width: 100% !important;
+      }
+
+      .column.top1 {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+      }
+
+      .column.top2 {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+      }
+
+      .column.top1:hover {
+        transition: 0.5s !important;
+        background-color: #e3e3e3 !important;
+        transform: scale(1.05);
+        color: #23395D !important;
+      }
+
+      .column.top2:hover {
+        transition: 0.5s !important;
+        background-color: #F3F3F3 !important;
+        transform: scale(1.05);
+        color: #23395D !important;
+      }
+
+      .mcol {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+      }
+
+      .mcol2 {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+        padding-bottom: 15px !important;
+      }
+
+      .mcol_banner {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+        height: auto !important;
+        padding-top: 30px !important;
+        padding-bottom: 30px !important;
+      }
+
+      .mcol_hlcta {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+        height: auto !important;
+      }
+
+      .mcol_banner1 {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+        height: auto !important;
+        padding-top: 30px !important;
+        padding-bottom: 15px !important;
+      }
+
+      .mcol_banner2 {
+        width: 100% !important;
+        display: block !important;
+        max-width: 600px !important;
+        height: auto !important;
+        padding-top: 0px !important;
+        padding-bottom: 30px !important;
+      }
+
+      .mfullwidth {
+        width: 100% !important;
+        max-width: 600px !important;
+      }
+
+      .mcenter {
+        text-align: center !important;
+      }
+      .mimg_full {
+        width: 100% !important;
+        height: auto !important;
+      }
+    }
+  </style>
+  
+    <!--[if gte mso 9]>
+    <style>
+      li {
+      text-indent: -1em; /* Normalise space between bullets and text */
+      }
+      table { border-collapse: collapse; border-spacing: 0; }
+      td, a, span { border-collapse: collapse; mso-line-height-rule: exactly;}
+      ul, li, h1, h2, h3, h4, p { mso-hyphenate: none !important; }
+      a, ul, li, h1, h2, h3, h4, p { font-family:Arial, sans-serif;}
+      .sup { font-size: 100% !important; }
+    </style>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:AllowPNG/>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+  
+  
+    <!--[if gte mso 16]> 
+      <style>
+      .keep-white {
+        mso-style-textfill-type: gradient;
+        mso-style-textfill-fill-gradientfill-stoplist:"0 \#4E5054 -1 100000\,100000 \#4E5054 -1 100000";
+        color: #0B1228 !important;
+      }
+      </style>
+    <![endif]-->
+  
+</head>
+<body style="Margin: 0px; padding: 0px; background-color:#ffffff;" bgcolor="#ffffff" class="darkmode">
+  
+  <!-- Begin Brand Settings -->
+  
+   <!-- End Brand Settings -->
+    <!-- Begin Preheader text -->
+  <div style="font-size: 0px;line-height: 1px;mso-line-height-rule:exactly;display: none;max-width: 0px;max-height: 0px;opacity: 0;overflow: hidden;mso-hide:all;">Save the date: 13 - 17 October, 2025</div>
+  <div style="display: none; max-height: 0px; overflow: hidden;"><br>
+    &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;
+    <br>
+    &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;
+  </div>
+  <!-- End Preheader text -->
+  <!--[if (gte mso 9)|(IE)]>
+    <style>
+    .keep-black {
+        mso-style-textfill-type:gradient;
+        mso-style-textfill-fill-gradientfill-stoplist:"0 \#0B1228 1 100000\,99000 \#0B1228 1 100000";
+        color: #ffffff !important;
+    }
+    a.keep-black {
+        mso-style-textfill-type:gradient;
+        mso-style-textfill-fill-gradientfill-stoplist:"0 \#0B1228 1 100000\,99000 \#0B1228 1 100000";
+        color: #ffffff !important;
+    }
+    .keep-white {
+        mso-style-textfill-type:gradient;
+        mso-style-textfill-fill-gradientfill-stoplist:"0 \#ffffff 0 100000\,100000 \#ffffff 0 100000";
+        color: #0B1228 !important;
+    }
+    a.keep-white {
+        mso-style-textfill-type:gradient;
+        mso-style-textfill-fill-gradientfill-stoplist:"0 \#FF451A -1 100000\,100000 \#FF451A -1 100000";
+        color: #FF451A !important;
+    }
+    </style>
+    <![endif]-->
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;" role="presentation">
+    <tr>
+      <td align="center" valign="top">
+      <!-- BEGIN VIEW IN BROWSER (ELOQUA) -->
+        <span elqid="88" elqtype="DynamicContent" class="remove-absolute" style="display: block"></span>
+        <!-- END VIEW IN BROWSER (ELOQUA) -->
+        <!--[if (gte mso 9)|(IE)]>
+          <table align="center" border="0" cellspacing="0" cellpadding="0" width="680" role="presentation">
+            <tr>
+              <td align="center" valign="top" width="680">
+                <![endif]-->
+        <!-- === BEGIN HEADER === -->
+        
+            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+              <tr>
+                <td align="center" class="mpad darkmode" style="background-color: #F9F8F5; padding: 30px 40px 30px 40px;">
+                  <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                    <tr>
+                      <td align="center" valign="middle">
+                        <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                          <tr>
+                            <td align="center">
+                              
+                                <!--Icon logo image Start-->
+                                
+                                <!--Icon logo image End-->
+                                <!-- Full logo image light Start-->
+                                <table id="FullLight" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                  <tr>
+                                    <td>
+                                      <!--light mode Full logo image-->
+                                      <a target="_blank" href="https://www.genesys.com/en-gb?elqTrack=true"><img src="https://images.mktg.genesys.com/EloquaImages/clients/GenesysTelecommunicationsLaboratoriesInc/%7B91e32ef3-79e6-497f-8861-6f80397dc2bd%7D_reBrand_Genesys-Header-ID-Light_v2.png" class="light-img fadeimg" style="display: block;" width="190" alt="Genesys">
+                                        <!--dark mode Full logo image-->
+                                        <!--[if !mso]><! -->
+                                        <div class="dark-img fadeimg" style="display:none; overflow:hidden; width:0px; max-height:0px; max-width:0px; line-height:0px; visibility:hidden;padding-right: 190px;">
+                                          <a target="_blank" href="https://www.genesys.com/en-gb?elqTrack=true"><img class="dark-img fadeimg" src="https://images.mktg.genesys.com/EloquaImages/clients/GenesysTelecommunicationsLaboratoriesInc/%7Bdf73a598-994f-48cf-ab0f-fa21d031dd58%7D_reBrand_Genesys-Header-ID-Dark_v2.png" width="190" alt="Genesys"></a>
+                                        </div>
+                                        <!--<![endif]-->
+                                      </a>
+                                    </td>
+                                  </tr>
+                                </table>
+                                <!-- Full logo image light End-->
+                         
+                              
+                              </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+            
+              <!-- === END HEADER === -->
+        <!-- === BEGIN CONTENT === -->
+        
+            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+              <tr>
+                <td class="darkmode" align="center" style="background-color: #F9F8F5; padding: 0 0 16px 0px;">
+                  
+                    <a target="_blank" href="https://www.genesys.com/en-gb/events/learning-expedition-budapest?elqTrack=true&elqTrack=true"><img width="680" height="auto" style="display: block;" class="mimg_full" src="https://images.emlcdn.net/cdn/1002208/ff122663-322c-47be-95a6-2b31aa304ec1/CopyofPartnerDayUAEJune20251.png" alt="Genesys CX Community Day 25th June 2025"></a>
+                  </td>
+              </tr>
+            </table>
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+                <tr>
+                  <td align="left" class="mpad darkmode" style="font-size: 1px; line-height: 30px; background-color: #F9F8F5;">&nbsp;</td>
+                </tr>
+              </table>
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+              <tr>
+                <td class="mpad darkmode" align="left" style="background-color: #F9F8F5; padding: 0 40px 16px 40px;">
+                  
+                    <h2 class="darkContent" style="font-family: Arial, sans-serif; font-size: 26px; font-weight: 700; line-height: 30px; color: #0B1228; Margin: 0;">Join us at GITEX Global Dubai 2025</h2>
+                  
+                    </td>
+              </tr>
+            </table>
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+                <tr>
+                  <td align="left" class="mpad darkmode" style="font-size: 1px; line-height: 14px; background-color: #F9F8F5;">&nbsp;</td>
+                </tr>
+              </table>
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+              <tr>
+                <td align="left" class="mpad darkmode" style="background-color: #F9F8F5; padding: 0 40px 16px 40px;">
+                  
+                    <p class="darkContent" style="font-family: Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 26px; color: #0B1228; Margin: 0;">We&#x2019;re excited to invite you to GITEX Global Dubai 2025, where Genesys will be hosting a series of<a style="color: #ff451a; text-decoration: none; font-weight: 700;" class="darkLink" href="https://www.genesys.com/en-gb/events/gitex-global-dubai-2025-sessions?elqTrack=true"> <strong style="">exclusive live sessions</strong></a> and <a style="color: #ff451a; text-decoration: none; font-weight: 700;" class="darkLink" href="https://www.genesys.com/en-gb/events/gitex-global-2025?elqTrack=true"><strong style="">one-on-one meetings</strong></a> showcasing the latest innovations in AI, CX, and how businesses like yours are scaling with the power of Agentic AI.<br><br><strong style="">What&#x2019;s in store:<br></strong><br>- Live sessions at <strong style="">Hall 20, Booth D10</strong>, Dubai World Trade Centre. <br>- Topics include: optimizing team efficiency with AI-copilots, hyper-personalized customer journey management, autonomous decisioning, and more.<br>- Special partner sessions, announcements, and opportunities to engage with our experts.</p>
+                  </td>
+              </tr>
+            </table>
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+              <tr>
+                <td align="left" class="mpad darkmode" style="background-color: #F9F8F5; padding: 0 40px 16px 40px;">
+                  
+                    <p class="darkContent" style="font-family: Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 26px; color: #0B1228; Margin: 0;"><strong style="">How to get involved:<br></strong><br><a style="color: #ff451a; text-decoration: none; font-weight: 700;" class="darkLink" href="https://www.genesys.com/en-gb/events/gitex-global-dubai-2025-sessions?elqTrack=true"><strong style="">Register for the session(s)</strong></a> you want to attend → reserve your seat.<br><br><a style="color: #ff451a; text-decoration: none; font-weight: 700;" class="darkLink" href="https://www.genesys.com/en-gb/events/gitex-global-2025?elqTrack=true"><strong style="">Book a meeting</strong></a> with one of our experts during the event → let&#x2019;s discuss how Genesys solutions can address your specific challenges.<br><br>See you in Dubai!<br>The Genesys team</p>
+                  </td>
+              </tr>
+            </table>
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+                <tr>
+                  <td align="left" class="mpad darkmode" style="font-size: 1px; line-height: 14px; background-color: #F9F8F5;">&nbsp;</td>
+                </tr>
+              </table>
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+              <tr>
+                <td align="left" class="darkmode" style="background-color: #B1CADA; padding: 30px 40px 30px 40px;">
+                  <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                    <tr>
+                      <td align="left" style="padding: 0 0 30px 0;">
+                        
+                          <h2 class="darkContent" style="font-family: Arial, sans-serif; font-size: 26px; font-weight: 700; line-height: 30px; color: #0B1228; Margin: 0;">Gitex 2025</h2>
+                        </td>
+                    </tr>
+                    <tr>
+                      <td align="left">
+                        <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                          <tr>
+                            <td align="left" valign="top" width="20" style="padding-right: 10px;"><img src="https://images.mktg.genesys.com/EloquaImages/clients/GenesysTelecommunicationsLaboratoriesInc/%7Bccc41454-03c1-40b9-99c9-a1c55b694b31%7D_reBrand_Icon_Calendar_Azure.png" alt="Calendar Icon" width="20" height="auto" style="display: block;"></td>
+                            <td align="left" valign="top" style="padding: 0 0 16px 0;">
+                              
+                                <p class="darkContent" style="font-family: Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 26px; color: #0B1228; Margin: 0;">
+                                  <strong>
+                                    Date
+                                    :
+                                  </strong>
+                                  13 - 17 October 2025
+                                </p>
+                              </td>
+                          </tr>
+                          <tr>
+                            <td align="left" valign="top" width="20" style="padding-right: 10px;"><img src="https://images.mktg.genesys.com/EloquaImages/clients/GenesysTelecommunicationsLaboratoriesInc/%7B709d25b0-1840-49f8-9a35-5b3793ce1f1d%7D_reBrand_Icon_Clock_Azure.png" alt="Clock Icon" width="20" height="auto" style="display: block;"></td>
+                            <td align="left" valign="top" style="padding: 0 0 16px 0;">
+                              
+                                <p class="darkContent" style="font-family: Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 26px; color: #0B1228; Margin: 0;">
+                                  <strong>
+                                    Duration
+                                    :
+                                  </strong>
+                                  10:00 am - 5:00 pm
+                                </p>
+                              </td>
+                          </tr>
+                          <tr>
+                            <td align="left" valign="top" width="20" style="padding-right: 10px;"><img src="https://images.mktg.genesys.com/EloquaImages/clients/GenesysTelecommunicationsLaboratoriesInc/%7Bba2cb05a-ae9d-48a1-9696-4d9f9113aaaa%7D_reBrand_Icon_Cursor_Azure.png" alt="Map Icon" width="20" height="auto" style="display: block;"></td>
+                            <td align="left" valign="top" style="padding: 0;">
+                              
+                                <p class="darkContent" style="font-family: Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 26px; color: #0B1228; Margin: 0;">
+                                  <strong>
+                                    Location
+                                    :
+                                  </strong>
+                                  World Trade Center, Dubai, United Arab Emirates
+                                </p>
+                              </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="left" style="padding: 16px 0 0px 0"><!-- BUTTON -->
+                        <table border="0" cellspacing="0" cellpadding="0" role="presentation">
+                          <tr>
+                            <td align="center" class="button" style="border-radius: 15px;" bgcolor="#152550">
+                              
+                                <a target="_blank" href="https://www.genesys.com/en-gb/events/gitex-global-2025?elqTrack=true" style="font-family: Arial, sans-serif;
+                         font-size: 18px;
+                         font-weight: 700;
+                         line-height: 18px;
+                        
+                         text-decoration: none; color:#ffffff;
+
+                           border: 2px solid #ff451a;
+
+                           border-radius: 15px;
+
+                           padding: 15px;
+
+                           display: inline-block;">Register Now</a>
+                              </td>
+                          </tr>
+                         
+                        </table>
+                        <!-- END BUTTON -->
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+            <!-- START CALENDAR -->
+            
+              <!-- END CALENDAR -->
+            
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 680px;" role="presentation">
+                <tr>
+                  <td align="left" class="mpad darkmode" style="font-size: 1px; line-height: 14px; background-color: White;">&nbsp;</td>
+                </tr>
+              </table>
+            
+              <!-- ### END CONTENT ### -->
+        <!--[if (gte mso 9)|(IE)]>
+              </td>
+            </tr>
+          </table>
+          <![endif]-->
+        <!-- === BEGIN FOOTER === -->
+        
+          
+            
+            <span elqtype="DynamicContent" class="remove-absolute" style="display: block" elqid="53"></span>
+          <!-- ### END FOOTER ### -->
+        <!-- analytics -->
+        <table border="0" cellpadding="0" cellspacing="0">
+          <tr>
+            <td><span elqid="54" elqtype="DynamicContent" class="remove-absolute" style="display: block"></span></td>
+          </tr>
+        </table>
+        <!-- end analytics -->
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
